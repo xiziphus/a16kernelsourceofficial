@@ -33,6 +33,24 @@
       "message": "Per offline discussion, please abandon this patch and send again with Change-Id matching the CL created by the automerger, i.e. https://android-review.git.corp.google.com/c/kernel/common/+/3694846.",
       "revId": "593ff3eab2948a1bcfeb0ebb42381997673df684",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a763bbdf_442b2bed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3659872
+      },
+      "writtenOn": "2025-07-16T12:09:47Z",
+      "side": 1,
+      "message": "Done https://android-review.git.corp.google.com/c/kernel/common/+/3694846",
+      "parentUuid": "dfb3985f_d934facf",
+      "revId": "593ff3eab2948a1bcfeb0ebb42381997673df684",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
