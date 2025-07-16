@@ -16,6 +16,23 @@
       "message": "Just for reference, ABI changes introduced in our branch\nhttps://android-review.git.corp.google.com/c/kernel/common/+/3605570",
       "revId": "593ff3eab2948a1bcfeb0ebb42381997673df684",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dfb3985f_d934facf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2055842
+      },
+      "writtenOn": "2025-07-16T03:53:36Z",
+      "side": 1,
+      "message": "Per offline discussion, please abandon this patch and send again with Change-Id matching the CL created by the automerger, i.e. https://android-review.git.corp.google.com/c/kernel/common/+/3694846.",
+      "revId": "593ff3eab2948a1bcfeb0ebb42381997673df684",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
