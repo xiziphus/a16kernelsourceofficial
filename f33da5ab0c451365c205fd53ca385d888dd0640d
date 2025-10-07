@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb16e8ef_ade4099e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3485565
+      },
+      "writtenOn": "2025-10-07T07:32:45Z",
+      "side": 1,
+      "message": "What is the plan of upstreaming this change? Any reason why we can\u0027t wait at least for FROMLIST? Unless it\u0027s a 6.12-specific patch",
+      "revId": "f33da5ab0c451365c205fd53ca385d888dd0640d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
