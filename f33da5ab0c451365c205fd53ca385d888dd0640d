@@ -16,6 +16,24 @@
       "message": "What is the plan of upstreaming this change? Any reason why we can\u0027t wait at least for FROMLIST? Unless it\u0027s a 6.12-specific patch",
       "revId": "f33da5ab0c451365c205fd53ca385d888dd0640d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "10ed1430_b94fe6b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2046240
+      },
+      "writtenOn": "2025-10-09T23:49:15Z",
+      "side": 1,
+      "message": "I\u0027ve already asked Arselan to fold these two hunks into the earlier UPSTREAM commits in the series. They are only needed to backport the already-upstreamed parts here to our 6.12 kernel. Not needed for mainline or the eventual shape of 6.18.",
+      "parentUuid": "fb16e8ef_ade4099e",
+      "revId": "f33da5ab0c451365c205fd53ca385d888dd0640d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
