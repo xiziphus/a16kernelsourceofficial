@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b03c27e_f6d4b3a2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2025-10-15T15:46:26Z",
+      "side": 1,
+      "message": "It seems access permissions for android/abi_gki_aarch64.stg has been changed by this patch. Please re-push without changing file access rights.",
+      "revId": "b7554a865fab4b1e18afec2522d4784ee781733b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
